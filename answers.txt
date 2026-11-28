@@ -1,0 +1,12 @@
+Assignment 2 explantion 
+
+1. process_creation.c
+uses fork() to split into parent and child processes.the child gets 0 from fork(),the parent gets a positive PID, and each prints its own ID with getpid() 
+2.file1.c and file2.c
+file1.c defines hello() and prints a line,while file2.c declares hello() and calls it in main. compile the two files together build one program from two files.
+3.simple_program.c
+a basic program that prints a line using printf,then gets checked with ldd to see its shared libraries.
+4.linker 
+turns compiled object files into one executable and connects function calls across files, like linking hello in file2.c to its code in file1.c
+5.loader 
+loads the executable into memory when you run it and set up the shared librarires it needs   
